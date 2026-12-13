@@ -1,0 +1,13 @@
+Checked at: 2026-12-13 21:19:48 UTC
+Network: Robinhood Chain
+ETH price: $1474.36
+Minimum: $5 (0.003391 ETH)
+
+Rows in CSV: 12857
+Unique wallets: 12856
+Invalid wallets: 1
+Duplicate wallets: 0
+Could not check: 68
+
+ELIGIBLE: 208
+Not eligible: 12580
